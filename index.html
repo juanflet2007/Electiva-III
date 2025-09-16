@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="C:\Users\Personal\Desktop\Clase nª1\styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>JCFO</title>
+</head>
+<body>
+    <main class="container mx-auto p-8">
+        <section class="text-center mb-12">
+            <h2 class="text-4xl font-semibold mb-4">Bienvenido</h2>
+            <p class="text-lg text-gray-700 max-w-2xl mx-auto">Esta es una página web simple diseñada para proporcionar información básica de manera clara y concisa. Aquí puedes encontrar detalles sobre nuestros servicios y cómo contactarnos.</p>
+        </section>
+
+        <section class="mb-12">
+            <h3 class="text-2xl font-semibold mb-4">Sobre Nosotros</h3>
+            <p class="text-gray-600">Somos una empresa dedicada a ofrecer soluciones simples y efectivas. Nuestro enfoque está en la simplicidad y la eficiencia para satisfacer las necesidades de nuestros clientes sin complicaciones innecesarias.</p>
+            <ul class="list-disc list-inside mt-4 text-gray-600">
+                <li>Soluciones personalizadas</li>
+                <li>Atención rápida</li>
+                <li>Compromiso con la calidad</li>
+            </ul>
+        </section>
+
+        <section class="text-center">
+            <h3 class="text-2xl font-semibold mb-4">Contáctanos</h3>
+            <p class="text-gray-600 mb-6">Si tienes alguna pregunta o necesitas más información, no dudes en ponerte en contacto con nosotros.</p>
+            <form class="max-w-md mx-auto">
+                <input type="text" placeholder="Nombre" class="block w-full p-2 mb-4 border border-gray-300 rounded" required>
+                <input type="email" placeholder="Correo electrónico" class="block w-full p-2 mb-4 border border-gray-300 rounded" required>
+                <textarea placeholder="Mensaje" rows="4" class="block w-full p-2 mb-4 border border-gray-300 rounded" required></textarea>
+                <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias por tu mensaje! Nos pondremos en contacto pronto.');
+            this.reset();
+        });
+    </script>
+    <script src="D:\Electiva III\Clase nª1\index.js"></script>
+</body>
+</html>
